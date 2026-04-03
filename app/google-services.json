@@ -1,0 +1,28 @@
+{
+  "project_info": {
+    "project_number": "0",
+    "project_id": "notificationsapp-placeholder",
+    "storage_bucket": "notificationsapp-placeholder.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:0:android:0",
+        "android_client_info": {
+          "package_name": "com.example.notificationsapp"
+        }
+      },
+      "api_key": [
+        {
+          "current_key": "dummy_key"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
